@@ -1,0 +1,41 @@
+@charset "utf-8";
+body footer {
+}
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+.principal {
+}
+header {
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: normal;
+    font-size: 100px;
+}
+.principal section {
+}
+nav {
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    line-height: 80px;
+}
+header {
+    font-size: 80px;
+}
+.principal nav {
+}
+a:link {
+    color: #FFFFFF;
+    font-size: medium;
+}
+.izquierdo {
+    width: 390px;
+    float: left;
+    padding-top: 25px;
+
+}
+.izquierdo {
+    width: 390px;
+    padding-top: 25px;
+    text-align: justify;
+    padding-right: 25px;
+}
